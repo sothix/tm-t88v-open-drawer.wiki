@@ -36,7 +36,6 @@ Standard Linux command to open drawer of the TM-T88V (does not require this soft
     Network CUPS Printer: echo -e -n "\x1b\x70\x30\x40\x50" | lpr -o raw -P Epson-TM-Network 
 
 ---
-Edit:
 
 #Raw Data to printer From Windows
 You could probably use the kick code "\x1b\x70\x30\x40\x50" with the following below:
