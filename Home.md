@@ -34,3 +34,17 @@ Standard Linux command to open drawer of the TM-T88V (does not require this soft
     USB printer: echo -e -n "\x1b\x70\x30\x40\x50" > /dev/usb/lp0
 
     Network CUPS Printer: echo -e -n "\x1b\x70\x30\x40\x50" | lpr -o raw -P Epson-TM-Network 
+
+---
+Edit:
+
+#Raw Data to printer From Windows
+You could probably use the kick code "\x1b\x70\x30\x40\x50" with the following below:
+
+How to send raw data to a printer by using Visual C# .NET 
+https://support.microsoft.com/en-us/kb/322091
+
+Send Raw Data to a Printer by Using the Win32 API 
+https://support.microsoft.com/en-us/kb/138594
+
+
